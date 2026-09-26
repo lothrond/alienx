@@ -57,8 +57,8 @@ Changes (current)
 
     * ChromeOS device instruction
 	* Desktop performance
-	* Document console performance variables
-	* Document general performance variables
+	* Better document console performance variables
+	* Better document general performance variables
 	* Advanced cli utilities
     * Maybe define `server` profile
         * Also `server-gui` profile

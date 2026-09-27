@@ -195,7 +195,7 @@
 | (⚠️ WIP) `DECKY` | Enable decky loader | `no` \| `yes` |
 | (⚠️ WIP) `COCKPIT_ENABLED` | Optional www console | `no` \| `yes` |
 | (⚠️ WIP) `COCKPIT_PORT` | Change/Keep www console port | `9090` |
-| `MANGOHUD_ENABLED` | Support for a mangohud overlay | no \| yes |
+| `MANGOHUD_ENABLED` | Support for a mangohud overlay | `no` \| `yes` |
 | `OUTPUT_ISO` | Name the ISO | `debian-alienx-console-autoinst.iso` |
 | `GRUB_ENRTY` | Name the bootloader entry | `ALIENWARE X51 R3 - DESKTOP - AUTOMATED RECOVERY - (PRESEED) - (PLAYBOOK)` |
 
@@ -246,11 +246,11 @@
 
 | Environment        | Info | Value           |
 |--------------------|------|-----------------|
-| `GAMEMODE_ENABLED` | Feral Gamemode support | true \| false |
-| `GAMEMODE_IOPRIO`  | Gamemode I/O Priority | 0 \| 1 |
-| `GAMEMODE_RENICE`  | Gamemode niceness | -10 - 10 |
-| `GAMEMODE_SOFTREALTIME` | Gamemode realtime-like support | auto \| false \| true |
-| `GAMEMODE_INHIBIT_SCREENSAVER` | Inhibit screensaver | 1 \| 0 |
+| `GAMEMODE_ENABLED` | Feral Gamemode support | `false` \| `true` |
+| `GAMEMODE_IOPRIO`  | Gamemode I/O Priority | `0` \| `1` |
+| `GAMEMODE_RENICE`  | Gamemode niceness | `-10` - `10` |
+| `GAMEMODE_SOFTREALTIME` | Gamemode realtime-like support | `auto` \| `false` \| `true` |
+| `GAMEMODE_INHIBIT_SCREENSAVER` | Inhibit screensaver | `1` \| `0` |
 
 #### --> `config/performance.mk`
 - Contains general performance configurations.
@@ -259,33 +259,33 @@
 
 | Environment | Info | Value |
 |-------------|------|-------|
-| `CPU_GOVERNOR_PERFORMANCE` | Set CPU governer to performance | false \| true |
+| `CPU_GOVERNOR_PERFORMANCE` | Set CPU governer to performance | `false` \| `true` |
 
 ### Kernel sysctl settings
 
 | Environment | Info | Value |
 |-------------|------|-------|
-| `SYSCTL_TUNING` | Linux kernel sysctl perf tuning | false \| true |
-| `SYSCTL_VM_MAX_MAP_COUNT` | Change at your own risk/will | 2147483642 |
-| `SYSCTL_VM_SWAPPINESS` | Change at your own risk/will | 10 |
+| `SYSCTL_TUNING` | Linux kernel sysctl perf tuning | `false` \| `true` |
+| `SYSCTL_VM_MAX_MAP_COUNT` | Change at your own risk/will | `2147483642` |
+| `SYSCTL_VM_SWAPPINESS` | Change at your own risk/will | `10` |
 
 ### Kernel I/O performance settings
 
 | Environment | Info | Value |
 |-------------|------|-------|
-| `IO_SCHEDULER_TUNING` | ... | false \| true |
-| `IO_SCHEDULER_NVME` | ... | none |
-| `IO_SCHEDULER_SSD` | ... | mq-deadline |
-| `IO_SCHEDULER_HDD` | ... | bfq |
+| `IO_SCHEDULER_TUNING` | ... | `false` \| `true` |
+| `IO_SCHEDULER_NVME` | ... | `none` |
+| `IO_SCHEDULER_SSD` | ... | `mq-deadline` |
+| `IO_SCHEDULER_HDD` | ... | `bfq` |
 
 ### Nvidia performance settings
 
 | Environment | Info | Value |
 |-------------|------|-------|
-| `NVIDIA_POWERMIZER_MAX_PERF` | ... | false \| true |
-| `NVIDIA_ENABLE_MSI` | ... | 0 \| 1 |
-| `NVIDIA_XORG_TUNING` | ... | false \| true |
-| `NVIDIA_COOLBITS` | ... | 0 \| 12 \| 28 |
+| `NVIDIA_POWERMIZER_MAX_PERF` | ... | `false` \| `true` |
+| `NVIDIA_ENABLE_MSI` | ... | `0` \| `1` |
+| `NVIDIA_XORG_TUNING` | ... | `false` \| `true` |
+| `NVIDIA_COOLBITS` | ... | `0` \| `12` \| `28` |
 
 ---
 

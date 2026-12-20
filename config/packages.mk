@@ -45,12 +45,14 @@ PKGS_ACCEL_COMMON := vainfo mesa-va-drivers mesa-vdpau-drivers
 ##   * nvidia-driver-libs:i386
 ##
 ## (550 still lists Maxwell support).
-PKGS_GFX_NVIDIA := nvidia-tesla-470-driver
-PKGS_GFX_NVIDIA += xserver-xorg-video-nvidia-tesla-470
-PKGS_GFX_NVIDIA += nvidia-tesla-470-vulkan-icd
-PKGS_GFX_NVIDIA += nvidia-tesla-470-vdpau-driver
-PKGS_GFX_NVIDIA32 := nvidia-tesla-470-driver-libs:i386
-PKGS_GFX_NVIDIA32 += libnvidia-gl-470:i386
+NVIDIA_GFX_VERSION := 470
+
+PKGS_GFX_NVIDIA := nvidia-tesla-$(NVIDIA_GFX_VERSION)-driver
+PKGS_GFX_NVIDIA += xserver-xorg-video-nvidia-tesla-$(NVIDIA_GFX_VERSION)
+PKGS_GFX_NVIDIA += nvidia-tesla-$(NVIDIA_GFX_VERSION)-vulkan-icd
+PKGS_GFX_NVIDIA += nvidia-tesla-$(NVIDIA_GFX_VERSION)-vdpau-driver
+PKGS_GFX_NVIDIA32 := nvidia-tesla-$(NVIDIA_GFX_VERSION)-driver-libs:i386
+PKGS_GFX_NVIDIA32 += libnvidia-gl-$(NVIDIA_GFX_VERSION):i386
 PKGS_GFX_NVIDIA_ACCEL := $(PKGS_ACCEL_COMMON)
 
 ## AMD – generic modern stack (amdgpu + Mesa)

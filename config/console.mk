@@ -1,9 +1,15 @@
 # --- console configuration settings ---
 
-# --- Name the ISO ---
+# --- ISO settings ---
+
+# Name the ISO:
+# STATIC (CANNOT BE SET AT BUILD TIME).
+# Set here, or override in an override.mk.
 OUTPUT_ISO := debian-alienx-console-autoinst.iso
 
-# --- Name the bootloader menu entry ---
+# Name the bootloader menu entry:
+# STATIC (CANNOT BE SET AT BUILD TIME).
+# Set here, or override in an override.mk.
 GRUB_ENTRY := ALIENWARE X51 R3 - CONSOLE - AUTOMATED RECOVERY - (PRESEED) - (PLAYBOOK)
 
 # --- Define (native steam) console gaming ---

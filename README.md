@@ -90,15 +90,16 @@
 #### --> The configuration layout for the `console` profile:
 
 - `console.mk`
-- `gaming.mk`
 - `users.mk`
 - `passwords.mk`
+- `performance.mk`
 
 #### --> The configuration layout for the `desktop` profile:
 
 - `desktop.mk`
 - `users.mk`
 - `passwords.mk`
+- `performance.mk`
 
 ## Base Profile
 

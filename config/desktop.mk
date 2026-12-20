@@ -1,10 +1,22 @@
 # --- desktop configuration settings ---
 
-# --- Name the ISO ---
+# --- ISO settings ---
+
+# Name the ISO:
 OUTPUT_ISO := debian-alienx-desktop-autoinst.iso
 
-# --- Name the bootloader menu entry ---
+# Name the ISO bootloader menu entry:
 GRUB_ENTRY := ALIENWARE X51 R3 - DESKTOP - AUTOMATED RECOVERY - (PRESEED) - (PLAYBOOK)
+
+# --- Define desktop ---
+#
+# *DESKTOP* options:
+#
+#	- gnome
+#	- plasma
+#	- i3
+#
+DESKTOP ?= plasma
 
 # --- Define desktop graphics ---
 #
@@ -22,17 +34,9 @@ GRUB_ENTRY := ALIENWARE X51 R3 - DESKTOP - AUTOMATED RECOVERY - (PRESEED) - (PLA
 GRAPHICS ?= nvidia
 SESSION ?= wayland
 
-# --- Define desktop ---
-#
-# *DESKTOP* options:
-#
-#	- gnome
-#	- plasma
-#	- i3
-#
-DESKTOP ?= plasma
+# --- Define application support ---
 
-# --- Define office support ---
+# office support
 #
 # *OFFICE* options:
 #
@@ -41,7 +45,7 @@ DESKTOP ?= plasma
 #
 OFFICE ?= libre
 
-# --- Define www browser support ---
+# browser support:
 #
 # *BROWSER* options are:
 #
@@ -49,3 +53,9 @@ OFFICE ?= libre
 #	- firefox
 #
 BROWSER ?= firefox
+
+# --- Define desktop perfomance ---
+#
+#
+PERFORM ?= yes
+
